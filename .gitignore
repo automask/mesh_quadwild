@@ -120,7 +120,6 @@ celerybeat.pid
 *.sage.py
 
 # Environments
-.env
 .venv
 env/
 venv/
@@ -186,3 +185,5 @@ dataset/unit_augment/mesh_02.glb
 dataset/unit_augment/mesh_02.json
 
 temporary/*
+config.bat
+node_modules
